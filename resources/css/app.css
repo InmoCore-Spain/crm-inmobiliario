@@ -1,0 +1,43 @@
+@import 'tailwindcss';
+@custom-variant dark (&:where(.dark, .dark *));
+
+@source "../views/**/*.blade.php";
+@source "../**/*.blade.php";
+@source "../../app/Livewire/**/*.php";
+@source "../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php";
+
+@layer base {
+    :root {
+        /* Default Brand Theme: Heritage & Luxury */
+        --color-primary: #0F172A;
+        --color-secondary: #334155;
+        --color-accent: #C5A059;
+        --color-accent-hover: #B38E46;
+        --color-surface: #FFFFFF;
+        --color-surface-soft: #F8F8F5;
+        --color-text-main: #0F172A;
+        --color-text-muted: #64748B;
+        --color-border: #E2E8F0;
+
+        /* Backoffice Corporate Light Mode */
+        --color-backoffice-bg: #F8F8F5;
+        --color-backoffice-sidebar: #1E293B;
+
+        /* Dynamic Fonts */
+        --font-heading: 'Playfair Display', Georgia, serif;
+        --font-body: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    }
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--color-text-main);
+    background-color: var(--color-surface);
+}
+
+h1,
+h2,
+h3,
+.font-heading {
+    font-family: var(--font-heading);
+}
